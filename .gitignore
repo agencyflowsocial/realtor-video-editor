@@ -1,0 +1,16 @@
+# your videos, your brand details and work in progress never go to GitHub
+RAW-CLIPS/*
+!RAW-CLIPS/.gitkeep
+READY-TO-POST/*
+!READY-TO-POST/.gitkeep
+MY-BRAND/*
+!MY-BRAND/.gitkeep
+.work/
+.models/
+node_modules/
+.hyperframes/
+*.mp4
+*.mov
+.env
+.DS_Store
+Thumbs.db
